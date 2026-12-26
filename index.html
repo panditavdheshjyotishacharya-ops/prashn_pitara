@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRASHN PITARA | Quiz 11–20</title>
+<style>
+:root{--ink:#14213d;--violet:#5426a8;--blue:#2463eb;--aqua:#12b8a6;--gold:#e8a317;--bg:#f3f5ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 8%,#d8f4ff 0,transparent 28%),radial-gradient(circle at 88% 18%,#f8dcff 0,transparent 30%),linear-gradient(135deg,#f6f7ff,#fff9f0);font-family:"Noto Sans Devanagari","Mangal",system-ui,sans-serif;color:var(--ink);min-height:100vh}
+header{max-width:1000px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}.wordmark{font-size:25px;font-weight:1000;letter-spacing:.5px;color:#5426a8}.chip{border:1px solid #d7d8f5;border-radius:30px;padding:7px 12px;background:#ffffffc9;font-size:12px}
+main{max-width:850px;margin:14px auto 35px;padding:0 14px}.screen{background:#ffffffed;border:1px solid #e4e7ff;border-radius:28px;padding:clamp(19px,4vw,34px);box-shadow:0 22px 65px #34236c18}.hide{display:none!important}.center{text-align:center}
+h1{font-size:clamp(34px,7vw,52px);margin:8px 0;color:#5426a8;letter-spacing:1px}h2{margin:7px 0 14px;font-size:clamp(22px,4vw,30px)}p{line-height:1.65}.sub{color:#667085}.btn{border:0;border-radius:15px;padding:13px 22px;font:inherit;font-weight:850;color:white;background:linear-gradient(105deg,#245ce5,#6c3bc8 55%,#d13d91);box-shadow:0 9px 22px #5735b72e;cursor:pointer}.btn:active{transform:scale(.98)}.btn.secondary{background:#e9eaff;color:#43308b;box-shadow:none}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.brand-art{width:min(210px,55vw);height:auto;margin:2px auto 4px;display:block;filter:drop-shadow(0 12px 14px #6d45bd30);animation:open 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes open{0%{transform:scale(.08) rotate(-22deg);opacity:0}75%{transform:scale(1.1) rotate(4deg);opacity:1}100%{transform:scale(1);opacity:1}}
+.yt-link{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:#fff0f0;border:1px solid #ffd0d0;color:#c52222;text-decoration:none;font-weight:800;margin-top:10px}.yt-icon{width:36px;height:26px}
+.rule{background:#f3f4ff;border:1px solid #e1e4ff;border-radius:16px;padding:12px;margin:15px auto;max-width:520px;font-size:14px}
+input{width:100%;padding:14px;border:1.5px solid #d4d7f5;border-radius:13px;font:inherit;margin:6px 0 13px}label{display:block;text-align:left;font-weight:800}
+.progress{height:8px;border-radius:20px;background:#e9eaf4;overflow:hidden;margin:15px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#16b9b0,#3b82f6,#a855f7);transition:width .25s}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.timer{border-radius:30px;padding:8px 13px;background:#f1eaff;color:#7136b8;font-weight:900}.qtext{font-size:clamp(20px,4.4vw,27px);line-height:1.55;font-weight:850;margin:20px 0}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{padding:15px;border:2px solid #e0e6fa;border-radius:16px;background:#fff;text-align:left;font:inherit;font-weight:700;color:#202b48;cursor:pointer;min-height:62px;transition:.18s}.option:hover{border-color:#9475dd;background:#faf7ff}.option:disabled{cursor:default}.option.good{background:#e2f8ee;border-color:#18a66a}.option.bad{background:#fff0f0;border-color:#e34d5b}
+.picture{height:170px;max-width:460px;margin:0 auto 10px;border-radius:19px;background:linear-gradient(145deg,#f1faff,#f6f0ff);display:grid;place-items:center;overflow:hidden}.picture svg{width:100%;height:100%;padding:8px}
+.toast{position:fixed;z-index:10;left:50%;top:45%;transform:translate(-50%,-50%) scale(.8);opacity:0;pointer-events:none;background:#fff;border-radius:22px;padding:20px 28px;min-width:230px;text-align:center;box-shadow:0 20px 70px #1d17464a;border:2px solid #e6e7f4;transition:.15s}.toast.show{opacity:1;transform:translate(-50%,-50%) scale(1)}.toast strong{display:block;font-size:25px;margin-bottom:5px}.toast.ok{border-color:#16a36b}.toast.no{border-color:#e34d5b}.toast.time{border-color:#e4a11b}
+.result-number{font-size:50px;font-weight:1000;color:#6536b4}.certificate{border:10px double #c79b35;background:linear-gradient(130deg,#fffef8,#f8f4ff);padding:24px;text-align:center;min-height:430px;color:#29235a}.cert-heading{font-size:34px;font-weight:950;color:#a4771b}.cert-name{font-size:30px;font-weight:900;color:#5932a2;border-bottom:2px solid #c6b7ec;display:inline-block;padding:5px 20px}.award{display:flex;align-items:center;justify-content:center;gap:14px;margin:12px}.award svg{width:92px;height:92px;filter:drop-shadow(0 6px 5px #0002)}.award-name{font-size:24px;font-weight:950;color:#76521b}.cert-foot{display:flex;justify-content:space-between;text-align:left;margin-top:22px;font-size:13px}
+@media(max-width:560px){.options{grid-template-columns:1fr}.picture{height:145px}.cert-foot{flex-direction:column;gap:10px}.certificate{padding:14px;min-height:0}.award svg{width:75px;height:75px}}
+@media print{body{background:white}header,.no-print{display:none!important}main{margin:0;padding:0;max-width:none}.screen{padding:0;border:0;box-shadow:none}.certificate{height:190mm;min-height:190mm;display:flex;flex-direction:column;justify-content:center}@page{size:A4 landscape;margin:10mm}}
+</style></head>
+<body>
+<header><div class="wordmark">✦ PRASHN PITARA</div><div class="chip">RBSE • कक्षा 10 • विज्ञान</div></header>
+<main>
+<section id="home" class="screen center">
+<svg class="brand-art" viewBox="0 0 240 220" aria-label="खुली किताब का लोगो">
+<defs><linearGradient id="pg" x2="1" y2="1"><stop stop-color="#10b8c0"/><stop offset=".52" stop-color="#7650d8"/><stop offset="1" stop-color="#e64d9a"/></linearGradient></defs>
+<g fill="#f5b82e"><path d="M120 4l10 35h-20z"/><path d="M54 23l29 30-15 5z"/><path d="M186 23l-29 30 15 5z"/><path d="M13 87l40-1-8 15z"/><path d="M227 87l-40-1 8 15z"/></g>
+<path d="M120 78C80 53 38 65 22 82v104c33-18 66-14 98 9z" fill="url(#pg)" stroke="#45318d" stroke-width="5"/><path d="M120 78c40-25 82-13 98 4v104c-33-18-66-14-98 9z" fill="url(#pg)" stroke="#45318d" stroke-width="5"/><path d="M120 79v116" stroke="#fff" stroke-width="5"/><g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M43 108q29-12 57 3M43 130q29-12 57 3M140 111q29-12 57-3M140 133q29-12 57-3"/></g>
+</svg>
+<h1>PRASHN PITARA</h1><h2>ज्ञान की नई उड़ान, अपनी प्रतिभा की पहचान!</h2>
+<p><b>कक्षा 10 विज्ञान</b><br>अध्याय: जीव जनन कैसे करते हैं — जंतुओं में जनन</p>
+<a class="yt-link" href="https://youtube.com/@panditavdheshjyotishacharya" target="_blank" rel="noopener"><svg class="yt-icon" viewBox="0 0 40 28"><rect x="1" y="1" width="38" height="26" rx="7" fill="#f00"/><path d="M17 7l11 7-11 7z" fill="white"/></svg>YouTube चैनल Subscribe करें</a>
+<div class="rule">प्रश्न 11–20 • 10 प्रश्न • प्रत्येक प्रश्न के लिए 10 सेकंड<br>उत्तर चुनते ही सही / गलत परिणाम दिखेगा और अगला प्रश्न अपने आप आएगा।</div>
+<div class="actions"><button class="btn" onclick="show('student')">क्विज़ शुरू करें</button><button class="btn secondary" onclick="openLeaderboard()">🏆 ऑनलाइन लीडरबोर्ड</button></div>
+<p class="sub" style="font-size:12px">निर्माणकर्ता: अवधेश कुमार शर्मा • SRG अलवर</p>
+</section>
+<section id="student" class="screen hide"><h2 class="center">विद्यार्थी विवरण</h2><label>विद्यार्थी का नाम</label><input id="studentName" placeholder="अपना नाम लिखें" maxlength="60"><label>मोबाइल नंबर</label><input id="mobile" inputmode="numeric" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर"><p id="err" style="color:#c22"></p><div class="actions"><button class="btn" onclick="begin()">शुरू करें</button></div></section>
+<section id="quiz" class="screen hide"><div class="qhead"><b id="qno">प्रश्न 11 / 20</b><span class="timer" id="clock">आवाज़ चल रही है…</span></div><div class="progress"><div class="bar" id="bar"></div></div><div class="qhead"><span class="chip">विज्ञान • जंतुओं में जनन</span><button class="btn secondary" onclick="repeatQ()">🔊 प्रश्न दोबारा सुनें</button></div><div class="picture" id="picture"></div><div class="qtext" id="qtext"></div><div class="options" id="options"></div></section>
+<section id="result" class="screen hide center"><h2>आपका परिणाम</h2><div class="result-number" id="score"></div><div id="stats"></div><div class="actions"><button class="btn secondary" onclick="showReview()">उत्तर एवं व्याख्या</button><button class="btn" onclick="makeCert()">प्रमाण-पत्र देखें</button><button class="btn secondary" onclick="openLeaderboard()">🏆 ऑनलाइन रैंक देखें</button></div><div id="review" class="hide" style="text-align:left"></div></section>
+<section id="leaderboard" class="screen hide">
+<h2 class="center">🏆 PRASHN PITARA ऑनलाइन लीडरबोर्ड</h2>
+<p class="center sub">सबसे अधिक अंक पहले; बराबर अंक होने पर कम समय को प्राथमिकता।</p>
+<p id="leaderStatus" class="center">लीडरबोर्ड लोड हो रहा है…</p>
+<div style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;min-width:520px">
+<thead><tr style="background:#f0edff"><th style="padding:10px">रैंक</th><th style="padding:10px;text-align:left">विद्यार्थी</th><th style="padding:10px">अंक</th><th style="padding:10px">सही</th><th style="padding:10px">गलत</th><th style="padding:10px">छोड़े</th><th style="padding:10px">समय</th></tr></thead>
+<tbody id="leaderRows"></tbody>
+</table>
+</div>
+<div class="actions"><button class="btn secondary" onclick="loadLeaderboard()">🔄 Refresh</button><button class="btn" onclick="show('home')">मुख्य पृष्ठ</button></div>
+</section>
+<section id="certScreen" class="screen hide"><div class="certificate"><div style="letter-spacing:3px;color:#a4771b">✦ PRASHN PITARA ✦</div><div class="cert-heading">प्रशस्ति प्रमाण-पत्र</div><p>यह प्रमाणित किया जाता है कि</p><div class="cert-name" id="cname"></div><p>ने कक्षा 10 विज्ञान के “जंतुओं में जनन” क्विज़ में भाग लिया।</p><p>प्राप्तांक: <b id="cscore"></b> / 10 &nbsp; | &nbsp; प्रतिशत: <b id="cpct"></b></p><div class="award"><div id="awardImage"></div><div class="award-name" id="awardName"></div></div><p id="cdate"></p><div class="cert-foot"><div><b>निर्माणकर्ता</b><br>अवधेश कुमार शर्मा, SRG अलवर</div><div style="text-align:right"><b>PRASHN PITARA</b><br>ज्ञान • अभ्यास • प्रगति</div></div></div><div class="actions no-print"><button class="btn" onclick="window.print()">PDF / Print करें</button><button class="btn secondary" onclick="location.reload()">दोबारा क्विज़ दें</button></div></section>
+</main>
+<div id="toast" class="toast"><strong id="toastTitle"></strong><span id="toastText"></span></div>
+<script>
+const data=[
+[11,"लैंगिक जनन में नर तथा मादा युग्मकों के संलयन की क्रिया को क्या कहते हैं?",["परागण","निषेचन","रोपण","अंडोत्सर्ग"],1,"नर तथा मादा युग्मकों के संलयन की प्रक्रिया निषेचन कहलाती है।","gametes"],
+[12,"नर युग्मक और मादा युग्मक के संलयन से बनने वाली प्रथम कोशिका क्या कहलाती है?",["भ्रूण","युग्मनज (Zygote)","गर्भ","अंडाणु"],1,"नर और मादा युग्मकों के संलयन से युग्मनज बनता है।","zygote"],
+[13,"मानव में नर जनन कोशिका (युग्मक) कौन-सी है?",["अंडाणु","शुक्राणु","युग्मनज","वृषण"],1,"मानव में शुक्राणु नर जनन कोशिका या नर युग्मक है।","sperm"],
+[14,"मानव में मादा जनन कोशिका (युग्मक) क्या कहलाती है?",["शुक्राणु","अंडाणु","अंडाशय","डिंबवाहिनी"],1,"मानव में अंडाणु मादा जनन कोशिका या मादा युग्मक है।","ovum"],
+[15,"मनुष्य में नर जनन तंत्र का प्राथमिक जनन अंग कौन-सा है?",["शिश्न","शुक्रवाहिनी","वृषण (Testis)","प्रोस्टेट ग्रंथि"],2,"वृषण में शुक्राणुओं का निर्माण होता है और टेस्टोस्टेरोन हार्मोन स्रावित होता है।","testis"],
+[16,"मानव में वृषण उदर गुहा के बाहर वृषणकोष में क्यों स्थित होते हैं?",["स्थान की कमी के कारण","शुक्राणु निर्माण के लिए शरीर से कम तापमान चाहिए","हार्मोन स्राव के लिए","केवल सुरक्षा के लिए"],1,"शुक्राणु निर्माण के लिए शरीर के सामान्य तापमान से कुछ कम तापमान आवश्यक होता है।","temperature"],
+[17,"शुक्राणु निर्माण के लिए शरीर के सामान्य तापमान से लगभग कितना कम तापमान आवश्यक होता है?",["1°C से 1.5°C","2°C से 2.5°C","5°C से 6°C","10°C"],1,"शुक्राणु निर्माण के लिए वृषणकोष का तापमान शरीर के तापमान से लगभग 2–2.5°C कम रहता है।","temperature"],
+[18,"नर में मुख्य लैंगिक हार्मोन कौन-सा है?",["एस्ट्रोजन","प्रोजेस्टेरोन","टेस्टोस्टेरोन","इंसुलिन"],2,"टेस्टोस्टेरोन नर का प्रमुख लैंगिक हार्मोन है।","hormone"],
+[19,"टेस्टोस्टेरोन हार्मोन का स्राव किस अंग द्वारा होता है?",["अंडाशय","वृषण","पीयूष ग्रंथि","अधिवृक्क ग्रंथि"],1,"टेस्टोस्टेरोन का स्राव वृषण में स्थित अंतराली कोशिकाओं द्वारा होता है।","hormone"],
+[20,"लड़कों में यौवनारंभ के समय दाढ़ी-मूंछ आना और आवाज भारी होना किस हार्मोन के कारण होता है?",["थायरॉक्सिन","टेस्टोस्टेरोन","एस्ट्रोजन","एड्रिनेलीन"],1,"टेस्टोस्टेरोन के प्रभाव से लड़कों में कई द्वितीयक लैंगिक लक्षण विकसित होते हैं।","hormone"]
+];
+let order=[],pos=0,correct=0,incorrect=0,skipped=0,locked=false,timer=null,student={};
+const $=id=>document.getElementById(id);
+function show(id){["home","student","quiz","result","leaderboard","certScreen"].forEach(s=>$(s).classList.toggle("hide",s!==id))}
+function begin(){let n=$("studentName").value.trim(),m=$("mobile").value.replace(/\D/g,"");if(!n){$("err").textContent="अपना नाम लिखें।";return}if(!/^\d{10}$/.test(m)){$("err").textContent="10 अंकों का मोबाइल नंबर लिखें।";return}student={name:n,mobile:m};quizStart=Date.now();elapsedSeconds=0;order=[...data.keys()].sort(()=>Math.random()-.5);pos=correct=incorrect=skipped=0;show("quiz");render()}
+
+const API_URL = "https://script.google.com/macros/s/AKfycbyrcazFYV8kJzA3bPtInOKQDuZBtZF4dtquHTkQza1sVN_5hRfQ5TAtwhSq6RcRgeSm_w/exec";
+let quizStart = 0;
+let elapsedSeconds = 0;
+let lastSubmitted = false;
+
+function submitAttempt(){
+  const payload = {
+    name: student.name,
+    mobile: student.mobile,
+    score: correct,
+    correct: correct,
+    incorrect: incorrect,
+    skipped: skipped,
+    time: elapsedSeconds
+  };
+  const status = $("stats");
+  status.insertAdjacentHTML("beforeend", '<p id="saveStatus" style="color:#6b46b8;font-weight:800">⏳ ऑनलाइन रिजल्ट भेजा जा रहा है…</p>');
+  fetch(API_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: {"Content-Type": "text/plain;charset=UTF-8"},
+    body: JSON.stringify(payload)
+  }).then(() => {
+    lastSubmitted = true;
+    const el = $("saveStatus");
+    if (el) el.textContent = "📤 रिजल्ट सेव करने का अनुरोध भेज दिया गया है। रैंक देखने के लिए ऑनलाइन लीडरबोर्ड खोलें।";
+  }).catch(() => {
+    const el = $("saveStatus");
+    if (el) el.textContent = "⚠️ रिजल्ट भेजने में समस्या हुई। इंटरनेट जाँचकर दोबारा प्रयास करें।";
+  });
+}
+
+function openLeaderboard(){
+  show("leaderboard");
+  loadLeaderboard();
+}
+
+function loadLeaderboard(){
+  const rows = $("leaderRows");
+  const status = $("leaderStatus");
+  rows.innerHTML = "";
+  status.textContent = "लीडरबोर्ड लोड हो रहा है…";
+  const old = document.getElementById("leaderJsonp");
+  if (old) old.remove();
+
+  const callbackName = "ppLeaderboardCallback";
+  window[callbackName] = function(data){
+    rows.innerHTML = "";
+    if (!Array.isArray(data) || data.length === 0) {
+      status.textContent = "अभी कोई परिणाम उपलब्ध नहीं है।";
+      return;
+    }
+    status.textContent = "कुल प्रतिभागी: " + data.length;
+    data.forEach(item => {
+      const tr = document.createElement("tr");
+      tr.style.borderBottom = "1px solid #e6e6f2";
+      const values = [
+        "#" + item.rank,
+        item.name || "विद्यार्थी",
+        (item.score ?? 0) + "/10",
+        item.correct ?? 0,
+        item.incorrect ?? 0,
+        item.skipped ?? 0,
+        (item.time ?? 0) + " सेकंड"
+      ];
+      values.forEach((value, i) => {
+        const td = document.createElement("td");
+        td.textContent = value;
+        td.style.padding = "10px";
+        td.style.textAlign = i === 1 ? "left" : "center";
+        tr.appendChild(td);
+      });
+      rows.appendChild(tr);
+    });
+    delete window[callbackName];
+  };
+  const script = document.createElement("script");
+  script.id = "leaderJsonp";
+  script.src = API_URL + "?action=leaderboard&callback=" + callbackName + "&_=" + Date.now();
+  script.onerror = function(){
+    status.textContent = "लीडरबोर्ड लोड नहीं हुआ। इंटरनेट या Apps Script URL जाँचें।";
+    delete window[callbackName];
+  };
+  document.body.appendChild(script);
+}
+
+function visual(kind){let x={gametes:`<circle cx="105" cy="75" r="32" fill="#bde3ff" stroke="#2680c5" stroke-width="4"/><circle cx="315" cy="75" r="32" fill="#ffc9e3" stroke="#d94c98" stroke-width="4"/><path d="M150 75h110m-15-12 15 12-15 12" fill="none" stroke="#8861d6" stroke-width="5"/>`,zygote:`<circle cx="210" cy="80" r="55" fill="#d9c7ff" stroke="#8157c7" stroke-width="5"/><circle cx="210" cy="80" r="21" fill="#e65a9d"/><g fill="#f5b72b"><circle cx="170" cy="45" r="5"/><circle cx="250" cy="45" r="5"/><circle cx="170" cy="115" r="5"/><circle cx="250" cy="115" r="5"/></g>`,sperm:`<ellipse cx="115" cy="78" rx="23" ry="15" fill="#68a9ec" stroke="#2463aa" stroke-width="3"/><path d="M138 78q48-54 85 0t80 0" fill="none" stroke="#2463aa" stroke-width="4"/>`,ovum:`<circle cx="210" cy="80" r="60" fill="#ffc8df" stroke="#d94c98" stroke-width="5"/><circle cx="210" cy="80" r="22" fill="#a47be1"/>`,testis:`<path d="M170 20q-60 25-42 92q15 45 82 29q54-20 28-83q-20-48-68-38" fill="#f7d48b" stroke="#b77b27" stroke-width="5"/><path d="M175 42q-25 30 0 72m24-70q-22 34 5 70m19-58q-18 27 0 48" fill="none" stroke="#c48b3d" stroke-width="5"/>`,temperature:`<rect x="92" y="20" width="34" height="105" rx="17" fill="#fff" stroke="#5688ce" stroke-width="5"/><rect x="103" y="56" width="12" height="70" rx="6" fill="#ed6c83"/><circle cx="109" cy="128" r="23" fill="#ed6c83"/><path d="M180 45h110M180 78h80M180 111h95" stroke="#6e58b6" stroke-width="8" stroke-linecap="round"/>`,hormone:`<path d="M210 15l20 42 46 7-34 33 8 47-40-23-40 23 8-47-34-33 46-7z" fill="#f4bd38" stroke="#bf7b16" stroke-width="5"/>`};return `<svg viewBox="0 0 420 160" xmlns="http://www.w3.org/2000/svg">${x[kind]}</svg>`}
+function say(t,done){if(!("speechSynthesis"in window)){done();return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang="hi-IN";u.rate=.86;let v=speechSynthesis.getVoices().find(z=>z.lang==="hi-IN");if(v)u.voice=v;u.onend=done;u.onerror=done;speechSynthesis.speak(u)}
+function render(){
+  clearInterval(timer);
+  speechSynthesis.cancel();
+  locked=false;
+  let q=data[order[pos]];
+  $("qno").textContent=`प्रश्न ${q[0]} / 20`;
+  $("bar").style.width=(pos*10)+"%";
+  $("qtext").textContent=q[1];
+  $("picture").innerHTML=visual(q[5]);
+  $("options").innerHTML="";
+  q[2].forEach((v,j)=>{
+    let b=document.createElement("button");
+    b.className="option";
+    b.textContent=["(अ) ","(ब) ","(स) ","(द) "][j]+v;
+    b.onclick=()=>answer(j);
+    $("options").appendChild(b);
+  });
+  $("clock").textContent="🔊 प्रश्न और विकल्प सुनें…";
+  // Countdown starts only after the complete spoken question and options finish.
+  say(q[1]+"। विकल्प हैं। "+q[2].map((v,j)=>(j+1)+". "+v).join("। "),()=>{
+    if(!locked) startTimer();
+  });
+}
+function repeatQ(){let q=data[order[pos]];say(q[1]+"। विकल्प हैं। "+q[2].map((v,j)=>(j+1)+". "+v).join("। "),()=>{})}
+function startTimer(){
+  if(locked || timer) return;
+  let t=10;
+  $("clock").textContent="⏱ "+t+" सेकंड";
+  timer=setInterval(()=>{
+    t--;
+    $("clock").textContent="⏱ "+t+" सेकंड";
+    if(t<=0){
+      clearInterval(timer);
+      timer=null;
+      answer(-1);
+    }
+  },1000);
+}
+function popup(type,title,desc){let t=$("toast");t.className="toast show "+type;$("toastTitle").textContent=title;$("toastText").textContent=desc;setTimeout(()=>t.classList.remove("show"),950)}
+function answer(ch){if(locked)return;locked=true;clearInterval(timer);timer=null;let q=data[order[pos]],bs=[...$("options").children];bs.forEach((b,j)=>{b.disabled=true;if(j===q[3])b.classList.add("good");if(j===ch&&ch!==q[3])b.classList.add("bad")});if(ch===q[3]){correct++;popup("ok","✓ सही उत्तर","बहुत बढ़िया!")}else if(ch===-1){skipped++;popup("time","⏰ TIME UP","समय समाप्त हो गया")}else{incorrect++;popup("no","✕ गलत उत्तर","सही उत्तर: "+q[2][q[3]])}setTimeout(()=>{pos++;if(pos>=10)finish();else render()},1000)}
+function finish(){elapsedSeconds=Math.max(1,Math.round((Date.now()-quizStart)/1000));show("result");$("score").textContent=correct+" / 10";$("stats").innerHTML=`<p>प्रतिशत: <b>${correct*10}%</b></p><p>सही: ${correct} &nbsp; गलत: ${incorrect} &nbsp; छोड़े: ${skipped}</p><p>कुल समय: <b>${elapsedSeconds} सेकंड</b></p>`;submitAttempt()}
+function showReview(){let el=$("review");el.classList.toggle("hide");el.innerHTML=order.map(k=>{let q=data[k];return `<p><b>${q[0]}. ${q[1]}</b><br>सही उत्तर: <b>${q[2][q[3]]}</b><br>${q[4]}</p><hr>`}).join("")}
+function jewel(type){let fills={EMERALD:["#064e3b","#34d399","#a7f3d0"],DIAMOND:["#164e63","#67e8f9","#f0f9ff"],PLATINUM:["#475569","#cbd5e1","#fff"],GOLD:["#92400e","#fbbf24","#fff1a8"],SILVER:["#475569","#cbd5e1","#f8fafc"]};let c=fills[type]||fills.SILVER;return `<svg viewBox="0 0 120 120" role="img" aria-label="${type} medal"><defs><linearGradient id="r${type}" x2="1" y2="1"><stop stop-color="${c[0]}"/><stop offset=".5" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient></defs><path d="M34 7h20l6 38-18 12zM86 7H66l-6 38 18 12z" fill="${c[0]}" stroke="#fff" stroke-width="2"/><circle cx="60" cy="73" r="39" fill="url(#r${type})" stroke="${c[0]}" stroke-width="5"/><path d="M60 43l9 19 21 3-15 15 4 21-19-10-19 10 4-21-15-15 21-3z" fill="${c[2]}" stroke="${c[0]}" stroke-width="2"/></svg>`}
+function makeCert(){let pct=correct*10,type=pct>=90?"EMERALD":pct>=80?"DIAMOND":pct>=70?"PLATINUM":pct>=60?"GOLD":pct>=40?"SILVER":"EFFORT";let names={EMERALD:"EMERALD",DIAMOND:"DIAMOND",PLATINUM:"PLATINUM",GOLD:"GOLD",SILVER:"SILVER",EFFORT:"आपमें पूरी क्षमता है!"};$("cname").textContent=student.name;$("cscore").textContent=correct;$("cpct").textContent=pct+"%";$("awardName").textContent=names[type];$("awardImage").innerHTML=type==="EFFORT"?"🌟":jewel(type);$("cdate").textContent="दिनांक: "+new Date().toLocaleDateString("hi-IN");show("certScreen")}
+</script></body></html>
